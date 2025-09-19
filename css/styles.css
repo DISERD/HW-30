@@ -10,8 +10,38 @@ body {
 .square {
     width: 100px;
     height: 100px;
-    background-color: #0000ff;
-    /* Початковий колір */
-    
+    animation: moveSquare 4s infinite linear;
     position: relative;
+}
+
+@keyframes moveSquare {
+    0% {
+        transform: translate(0, 0);
+        background-color: #0000ff;
+        /* Синій */
+    }
+
+    25% {
+        transform: translate(200px, 0);
+        background-color: #ff0000;
+        /* Червоний */
+    }
+
+    50% {
+        transform: translate(200px, 200px);
+        background-color: #008000;
+        /* Зелений */
+    }
+
+    75% {
+        transform: translate(0, 200px);
+        background-color: #ffa500;
+        /* Помаранчевий */
+    }
+
+    100% {
+        transform: translate(0, 0);
+        background-color: #0000ff;
+        /* Синій */
+    }
 }
